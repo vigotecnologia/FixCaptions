@@ -6,6 +6,10 @@ gráfico padrão do Rocky Linux 10.
 
 Projeto totalmente criado por I.A., com o [Claude Code](https://claude.com/claude-code).
 
+![image](https://github.com/vigotecnologia/FixCaptions/Captura de tela 2026-11-30 084746.png)
+![image](https://github.com/vigotecnologia/FixCaptions/Captura de tela 2026-11-30 084813.png)
+![image](https://github.com/vigotecnologia/FixCaptions/Captura de tela 2026-11-30 084954.png)
+
 ## Compilar
 
 ```
